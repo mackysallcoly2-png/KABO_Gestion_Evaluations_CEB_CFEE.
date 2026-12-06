@@ -7,10 +7,11 @@ notes dissociées **Ressources / Compétence**, barèmes officiels CI → CM2 (r
 procès-verbal de délibération, bulletins individuels, suivi Pré-test / Post-test et fiche d'évolution de chaque élève.
 
 ## 🌐 Accès en ligne
-**👉 https://kabo-gestion-evaluations.netlify.app**
+- **Vercel** : https://kabogestionevaluationscebcfee.vercel.app
+- **Netlify** : https://kabo-gestion-evaluations.netlify.app
 
 ## Utilisation
-- **En ligne** : ouvrez https://kabo-gestion-evaluations.netlify.app (mise à jour automatique à chaque modification du dépôt).
+- **En ligne** : ouvrez l'une des adresses ci-dessus (mise à jour automatique à chaque modification du dépôt).
 - **Hors-ligne** : téléchargez `index.html` et ouvrez-le dans Chrome, Edge ou Firefox. Aucune connexion n'est nécessaire.
 - **Version Excel** : [`telechargements/KABO_Gestion_Evaluations_CEB_CFEE.xlsx`](telechargements/KABO_Gestion_Evaluations_CEB_CFEE.xlsx) (mêmes paramétrages).
 
