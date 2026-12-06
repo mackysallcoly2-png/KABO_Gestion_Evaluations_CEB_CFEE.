@@ -1,0 +1,6 @@
+{
+  "cleanUrls": true,
+  "headers": [
+    { "source": "/telechargements/(.*)", "headers": [{ "key": "Content-Disposition", "value": "attachment" }] }
+  ]
+}
