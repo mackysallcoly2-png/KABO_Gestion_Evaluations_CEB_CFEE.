@@ -15,9 +15,13 @@ procès-verbal de délibération, bulletins individuels, suivi Pré-test / Post-
 - **Hors-ligne** : téléchargez `index.html` et ouvrez-le dans Chrome, Edge ou Firefox. Aucune connexion n'est nécessaire.
 - **Version Excel** : [`telechargements/KABO_Gestion_Evaluations_CEB_CFEE.xlsx`](telechargements/KABO_Gestion_Evaluations_CEB_CFEE.xlsx) (mêmes paramétrages).
 
-## Confidentialité
-Les données (élèves, notes, appréciations) restent **uniquement dans le navigateur de l'appareil** (stockage local).
-Aucune donnée n'est envoyée sur Internet. Exportez régulièrement une sauvegarde `.json` (onglet 7).
+## Compte enseignant et stockage en ligne (v3.0)
+- Chaque enseignant crée un **compte gratuit (e-mail + mot de passe)** et retrouve ses classes et ses notes sur **tous ses appareils et navigateurs**.
+- Les données sont enregistrées automatiquement en ligne (base Supabase hébergée en Europe, région Paris), avec une **copie sur l'appareil** pour continuer à travailler sans connexion ; l'envoi reprend dès le retour du réseau.
+- **Confidentialité** : chaque enseignant ne peut lire que ses propres données (sécurité au niveau des lignes de la base).
+- **Anti-écrasement** : si les données ont été modifiées depuis un autre appareil, l'application demande quelle version garder.
+- **Historique** : jusqu'à 50 versions antérieures conservées en ligne (au plus une toutes les 15 min), restaurables depuis l'onglet 7.
+- Mode **« Continuer sans compte »** toujours disponible (données dans le navigateur uniquement).
 
 ## Fonctionnalités
 1. Effectif & élèves (import CSV / Excel, noms en arabe)
